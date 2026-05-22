@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ochre-50: #fdfaf3;
+  --color-ochre-100: #f3ece0;
+  --color-ochre-200: #e7dabf;
+  --color-ochre-300: #d4a373;
+  --color-ochre-400: #bc8a5f;
+  --color-ochre-500: #a98467;
+  --color-ochre-600: #8c6e56;
+  --color-ochre-700: #6f5845;
+  --color-ochre-800: #524134;
+  --color-ochre-900: #352a22;
+  --color-ochre-950: #1a1612;
+
+  --color-mexico-green: #006847;
+  --color-mexico-red: #CE1126;
+}
+
+@layer base {
+  body {
+    @apply bg-ochre-100 text-ochre-900 font-sans antialiased transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-ochre-950 text-ochre-100;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.museum-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(169, 132, 103, 0.1) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.dark .museum-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(212, 163, 115, 0.05) 1px, transparent 0);
+}
+
+.exhibit-card {
+  @apply bg-ochre-200/30 dark:bg-ochre-900/40 border border-ochre-200/50 dark:border-ochre-800 shadow-sm transition-all duration-500;
+}
+
+.dark .exhibit-card {
+  @apply shadow-none;
+}
+
+.exhibit-card:hover {
+  @apply bg-ochre-200/60 dark:bg-ochre-800 shadow-2xl -translate-y-2 border-ochre-300 dark:border-ochre-700;
+}

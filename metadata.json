@@ -1,0 +1,6 @@
+{
+  "name": "Museo del Voto",
+  "description": "Un recorrido virtual por los hitos, procesos y retos que han forjado el sistema electoral en México.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
